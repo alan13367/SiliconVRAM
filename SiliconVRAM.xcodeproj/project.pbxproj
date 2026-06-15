@@ -1,0 +1,673 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		063515D9686CDB4DBA28A173 /* OperationNotice.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF333C58C9B6D52DD2D1CC2C /* OperationNotice.swift */; };
+		0E5280E4D073500B84811EAE /* MemoryFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3FDBBA96D6DA7E685298066 /* MemoryFormatting.swift */; };
+		0ECA5B23BC0F38C38DEB1A15 /* AllocationControlView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 245D6D043CCBC852A17A9E1E /* AllocationControlView.swift */; };
+		104C386B5221FD3BE04FE82A /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4A08CF9303956D822027E79 /* main.swift */; };
+		11406D5F2EF3D7A3F1BF0466 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4A96B9F00ED61744E0DC9FF /* ContentView.swift */; };
+		1288825032958E2E6EFB41F6 /* MemoryLimitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20760ED10235F1A572FBCAE2 /* MemoryLimitService.swift */; };
+		1A62D7D9AC021B456B58406C /* HelperSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1AF58AE0D24652589AD8134 /* HelperSetupView.swift */; };
+		1D52C2EDFF3E95C8D5723835 /* PrivilegedHelperManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05E3F02099DDAB54EC33E808 /* PrivilegedHelperManager.swift */; };
+		1DDA1F1C8A21D25314148E45 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DCB75D3B8A114EEF968ACE12 /* Assets.xcassets */; };
+		26617A295ED87F3196A4F383 /* PrivilegedHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = A79ECE27946DE9E51ADC5D54 /* PrivilegedHelper.swift */; };
+		2BDFEB7A0F28623C9CBB820D /* MemorySnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 280CDFEE1234036434545A57 /* MemorySnapshot.swift */; };
+		47F2CD196F7D4F26E22E503B /* MemorySafetyPolicyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CFCB518F83DDAF3A7765E93 /* MemorySafetyPolicyTests.swift */; };
+		497B00CDE5B826A168AB5B3E /* MemorySafetyPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0AAF92287BC8ABD626B25A3 /* MemorySafetyPolicy.swift */; };
+		6D365765C0FF2D3956216180 /* PrivilegedHelperProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8229186A735986B7F24867C9 /* PrivilegedHelperProtocol.swift */; };
+		749E191308225A6F189D4C6A /* CurrentConfigurationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D97ADCDBA34F9005296A0FA8 /* CurrentConfigurationView.swift */; };
+		7E359685AEEE7B2251F37E9B /* SiliconVRAMApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C3EFBCBB923189CAA23B4C8 /* SiliconVRAMApp.swift */; };
+		8F2CE242BC52D7982581B1D9 /* MemoryAllocationStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDB99B200AAEC2F95EAA1B73 /* MemoryAllocationStore.swift */; };
+		A27A7596A0E9F5FC0C408152 /* PrivilegedHelperProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8229186A735986B7F24867C9 /* PrivilegedHelperProtocol.swift */; };
+		B0441DBB32D98C1E04622CBE /* MemoryAllocationStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F2F3FD6A26C41F1905CDAC4 /* MemoryAllocationStoreTests.swift */; };
+		E54666BA6C683C34749CA807 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57616BCC5337CC24005E5B26 /* SettingsView.swift */; };
+		F639E7DEAE96A65EFE4BA2AE /* PrivilegedHelperStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9603F8F043DC1A5DFC827F45 /* PrivilegedHelperStatus.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B13F1C31045044EC5FF0A70D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AF64F3A0AF3E725EEEE155A4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FCA13076B52C47AA63B89849;
+			remoteInfo = SiliconVRAM;
+		};
+		F28D49036F24DA25644969EF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AF64F3A0AF3E725EEEE155A4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 916F31675A4036F0A33A94E7;
+			remoteInfo = SiliconVRAMHelper;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		05E3F02099DDAB54EC33E808 /* PrivilegedHelperManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivilegedHelperManager.swift; sourceTree = "<group>"; };
+		09B2496C0DB81091916F02CF /* SiliconVRAMTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SiliconVRAMTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0CFCB518F83DDAF3A7765E93 /* MemorySafetyPolicyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemorySafetyPolicyTests.swift; sourceTree = "<group>"; };
+		17262B37122D3320B2071F9D /* SiliconVRAM.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SiliconVRAM.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		20760ED10235F1A572FBCAE2 /* MemoryLimitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryLimitService.swift; sourceTree = "<group>"; };
+		245D6D043CCBC852A17A9E1E /* AllocationControlView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AllocationControlView.swift; sourceTree = "<group>"; };
+		280CDFEE1234036434545A57 /* MemorySnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemorySnapshot.swift; sourceTree = "<group>"; };
+		2F2F3FD6A26C41F1905CDAC4 /* MemoryAllocationStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryAllocationStoreTests.swift; sourceTree = "<group>"; };
+		4C3EFBCBB923189CAA23B4C8 /* SiliconVRAMApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SiliconVRAMApp.swift; sourceTree = "<group>"; };
+		57616BCC5337CC24005E5B26 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		62A9B9A9FD2C8F6BC9CEF7A1 /* SiliconVRAMHelper */ = {isa = PBXFileReference; includeInIndex = 0; path = SiliconVRAMHelper; sourceTree = BUILT_PRODUCTS_DIR; };
+		8229186A735986B7F24867C9 /* PrivilegedHelperProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivilegedHelperProtocol.swift; sourceTree = "<group>"; };
+		9603F8F043DC1A5DFC827F45 /* PrivilegedHelperStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivilegedHelperStatus.swift; sourceTree = "<group>"; };
+		A4A08CF9303956D822027E79 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		A79ECE27946DE9E51ADC5D54 /* PrivilegedHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivilegedHelper.swift; sourceTree = "<group>"; };
+		C0AAF92287BC8ABD626B25A3 /* MemorySafetyPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemorySafetyPolicy.swift; sourceTree = "<group>"; };
+		C4A96B9F00ED61744E0DC9FF /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		D97ADCDBA34F9005296A0FA8 /* CurrentConfigurationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrentConfigurationView.swift; sourceTree = "<group>"; };
+		DCB75D3B8A114EEF968ACE12 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E1AF58AE0D24652589AD8134 /* HelperSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelperSetupView.swift; sourceTree = "<group>"; };
+		E3FDBBA96D6DA7E685298066 /* MemoryFormatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryFormatting.swift; sourceTree = "<group>"; };
+		EF333C58C9B6D52DD2D1CC2C /* OperationNotice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OperationNotice.swift; sourceTree = "<group>"; };
+		FDB99B200AAEC2F95EAA1B73 /* MemoryAllocationStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryAllocationStore.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		11D821D2C2A4CE4AC555219D /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				280CDFEE1234036434545A57 /* MemorySnapshot.swift */,
+				EF333C58C9B6D52DD2D1CC2C /* OperationNotice.swift */,
+				9603F8F043DC1A5DFC827F45 /* PrivilegedHelperStatus.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		4CE633381A47B437F8F83D7D /* SiliconVRAMTests */ = {
+			isa = PBXGroup;
+			children = (
+				2F2F3FD6A26C41F1905CDAC4 /* MemoryAllocationStoreTests.swift */,
+				0CFCB518F83DDAF3A7765E93 /* MemorySafetyPolicyTests.swift */,
+			);
+			path = SiliconVRAMTests;
+			sourceTree = "<group>";
+		};
+		8324D73A3461A4933D95088A /* Stores */ = {
+			isa = PBXGroup;
+			children = (
+				FDB99B200AAEC2F95EAA1B73 /* MemoryAllocationStore.swift */,
+			);
+			path = Stores;
+			sourceTree = "<group>";
+		};
+		8E0A2C04D25AB1E407D1E898 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				8229186A735986B7F24867C9 /* PrivilegedHelperProtocol.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		98DC90F17D2CE5D8812173CE = {
+			isa = PBXGroup;
+			children = (
+				8E0A2C04D25AB1E407D1E898 /* Shared */,
+				A3B35733C8589A1BC366DD3F /* Sources */,
+				FFC81A9650B2C7E6932A39AC /* Tests */,
+				AE5559E8785976D5F86DC4A0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9E261A35E19ECB6A9E653061 /* SiliconVRAM */ = {
+			isa = PBXGroup;
+			children = (
+				DCB75D3B8A114EEF968ACE12 /* Assets.xcassets */,
+				BCE100819BAFC779850F183C /* App */,
+				11D821D2C2A4CE4AC555219D /* Models */,
+				B9339B72A616F4740DB7CB32 /* Services */,
+				8324D73A3461A4933D95088A /* Stores */,
+				B16A2DC5E126CF19F021E400 /* Support */,
+				CAE8A6210391A7FC3F5C2761 /* Views */,
+			);
+			path = SiliconVRAM;
+			sourceTree = "<group>";
+		};
+		A3B35733C8589A1BC366DD3F /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				9E261A35E19ECB6A9E653061 /* SiliconVRAM */,
+				C4B908C9352DA7B8CDAE506F /* SiliconVRAMHelper */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		AE5559E8785976D5F86DC4A0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				17262B37122D3320B2071F9D /* SiliconVRAM.app */,
+				62A9B9A9FD2C8F6BC9CEF7A1 /* SiliconVRAMHelper */,
+				09B2496C0DB81091916F02CF /* SiliconVRAMTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B16A2DC5E126CF19F021E400 /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				E3FDBBA96D6DA7E685298066 /* MemoryFormatting.swift */,
+				C0AAF92287BC8ABD626B25A3 /* MemorySafetyPolicy.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		B9339B72A616F4740DB7CB32 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				20760ED10235F1A572FBCAE2 /* MemoryLimitService.swift */,
+				05E3F02099DDAB54EC33E808 /* PrivilegedHelperManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		BCE100819BAFC779850F183C /* App */ = {
+			isa = PBXGroup;
+			children = (
+				4C3EFBCBB923189CAA23B4C8 /* SiliconVRAMApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		C4B908C9352DA7B8CDAE506F /* SiliconVRAMHelper */ = {
+			isa = PBXGroup;
+			children = (
+				A4A08CF9303956D822027E79 /* main.swift */,
+				A79ECE27946DE9E51ADC5D54 /* PrivilegedHelper.swift */,
+			);
+			path = SiliconVRAMHelper;
+			sourceTree = "<group>";
+		};
+		CAE8A6210391A7FC3F5C2761 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				245D6D043CCBC852A17A9E1E /* AllocationControlView.swift */,
+				C4A96B9F00ED61744E0DC9FF /* ContentView.swift */,
+				D97ADCDBA34F9005296A0FA8 /* CurrentConfigurationView.swift */,
+				E1AF58AE0D24652589AD8134 /* HelperSetupView.swift */,
+				57616BCC5337CC24005E5B26 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		FFC81A9650B2C7E6932A39AC /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				4CE633381A47B437F8F83D7D /* SiliconVRAMTests */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		289907B4F1E0D2CD8528487E /* SiliconVRAMTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 83EC42E98C3FA2EB22ED1D33 /* Build configuration list for PBXNativeTarget "SiliconVRAMTests" */;
+			buildPhases = (
+				0CB60343343CA67BCA1BD661 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				58F15517946835A1BD909514 /* PBXTargetDependency */,
+			);
+			name = SiliconVRAMTests;
+			packageProductDependencies = (
+			);
+			productName = SiliconVRAMTests;
+			productReference = 09B2496C0DB81091916F02CF /* SiliconVRAMTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		916F31675A4036F0A33A94E7 /* SiliconVRAMHelper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A3B54001BED18AD5558A3699 /* Build configuration list for PBXNativeTarget "SiliconVRAMHelper" */;
+			buildPhases = (
+				03A0A2B29810DEF633C1D494 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SiliconVRAMHelper;
+			packageProductDependencies = (
+			);
+			productName = SiliconVRAMHelper;
+			productReference = 62A9B9A9FD2C8F6BC9CEF7A1 /* SiliconVRAMHelper */;
+			productType = "com.apple.product-type.tool";
+		};
+		FCA13076B52C47AA63B89849 /* SiliconVRAM */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 09343BD0C3659DC29D21FBAB /* Build configuration list for PBXNativeTarget "SiliconVRAM" */;
+			buildPhases = (
+				257125A49493E9F02E92B2AF /* Sources */,
+				25C096B1EBAB00F6EC84E8DC /* Resources */,
+				E24B5A82A4C1AE35C4E63B31 /* Embed Privileged Helper */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A482F6E306FCFE9BC24DF2BB /* PBXTargetDependency */,
+			);
+			name = SiliconVRAM;
+			packageProductDependencies = (
+			);
+			productName = SiliconVRAM;
+			productReference = 17262B37122D3320B2071F9D /* SiliconVRAM.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AF64F3A0AF3E725EEEE155A4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					289907B4F1E0D2CD8528487E = {
+						ProvisioningStyle = Automatic;
+					};
+					916F31675A4036F0A33A94E7 = {
+						ProvisioningStyle = Automatic;
+					};
+					FCA13076B52C47AA63B89849 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = B9021A8D92660DB7F39E44D0 /* Build configuration list for PBXProject "SiliconVRAM" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 98DC90F17D2CE5D8812173CE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = AE5559E8785976D5F86DC4A0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FCA13076B52C47AA63B89849 /* SiliconVRAM */,
+				916F31675A4036F0A33A94E7 /* SiliconVRAMHelper */,
+				289907B4F1E0D2CD8528487E /* SiliconVRAMTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		25C096B1EBAB00F6EC84E8DC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1DDA1F1C8A21D25314148E45 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		E24B5A82A4C1AE35C4E63B31 /* Embed Privileged Helper */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Embed Privileged Helper";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -euo pipefail\nAPP_CONTENTS=\"${TARGET_BUILD_DIR}/${WRAPPER_NAME}/Contents\"\nmkdir -p \"${APP_CONTENTS}/MacOS\"\nmkdir -p \"${APP_CONTENTS}/Library/LaunchDaemons\"\nrm -f \"${APP_CONTENTS}/Library/LaunchDaemons/\"*.plist\n/usr/bin/ditto \\\n  \"${BUILT_PRODUCTS_DIR}/SiliconVRAMHelper\" \\\n  \"${APP_CONTENTS}/MacOS/SiliconVRAMHelper\"\n/usr/bin/ditto \\\n  \"${SRCROOT}/Config/com.siliconvram.helper.plist\" \\\n  \"${APP_CONTENTS}/Library/LaunchDaemons/com.siliconvram.helper.plist\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		03A0A2B29810DEF633C1D494 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				26617A295ED87F3196A4F383 /* PrivilegedHelper.swift in Sources */,
+				A27A7596A0E9F5FC0C408152 /* PrivilegedHelperProtocol.swift in Sources */,
+				104C386B5221FD3BE04FE82A /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0CB60343343CA67BCA1BD661 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B0441DBB32D98C1E04622CBE /* MemoryAllocationStoreTests.swift in Sources */,
+				47F2CD196F7D4F26E22E503B /* MemorySafetyPolicyTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		257125A49493E9F02E92B2AF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0ECA5B23BC0F38C38DEB1A15 /* AllocationControlView.swift in Sources */,
+				11406D5F2EF3D7A3F1BF0466 /* ContentView.swift in Sources */,
+				749E191308225A6F189D4C6A /* CurrentConfigurationView.swift in Sources */,
+				1A62D7D9AC021B456B58406C /* HelperSetupView.swift in Sources */,
+				8F2CE242BC52D7982581B1D9 /* MemoryAllocationStore.swift in Sources */,
+				0E5280E4D073500B84811EAE /* MemoryFormatting.swift in Sources */,
+				1288825032958E2E6EFB41F6 /* MemoryLimitService.swift in Sources */,
+				497B00CDE5B826A168AB5B3E /* MemorySafetyPolicy.swift in Sources */,
+				2BDFEB7A0F28623C9CBB820D /* MemorySnapshot.swift in Sources */,
+				063515D9686CDB4DBA28A173 /* OperationNotice.swift in Sources */,
+				1D52C2EDFF3E95C8D5723835 /* PrivilegedHelperManager.swift in Sources */,
+				6D365765C0FF2D3956216180 /* PrivilegedHelperProtocol.swift in Sources */,
+				F639E7DEAE96A65EFE4BA2AE /* PrivilegedHelperStatus.swift in Sources */,
+				E54666BA6C683C34749CA807 /* SettingsView.swift in Sources */,
+				7E359685AEEE7B2251F37E9B /* SiliconVRAMApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		58F15517946835A1BD909514 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FCA13076B52C47AA63B89849 /* SiliconVRAM */;
+			targetProxy = B13F1C31045044EC5FF0A70D /* PBXContainerItemProxy */;
+		};
+		A482F6E306FCFE9BC24DF2BB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 916F31675A4036F0A33A94E7 /* SiliconVRAMHelper */;
+			targetProxy = F28D49036F24DA25644969EF /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		31F2FC9C254CB3DB971BCBA9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.siliconvram.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SiliconVRAM.app/Contents/MacOS/SiliconVRAM";
+			};
+			name = Debug;
+		};
+		4F2FA6E4594ECB53CA6DB105 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		70FB9438457A5BE2DAEE1210 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				CREATE_INFOPLIST_SECTION_IN_BINARY = YES;
+				ENABLE_DEBUG_DYLIB = NO;
+				INFOPLIST_FILE = "Config/Helper-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.siliconvram.helper;
+				PRODUCT_NAME = SiliconVRAMHelper;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		754DAEDA1D2FFEAF66A0455F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.siliconvram.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SiliconVRAM.app/Contents/MacOS/SiliconVRAM";
+			};
+			name = Release;
+		};
+		89583E6450F0AAF774F08BD5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		C1EB4391AFF0F59CE0FB9EA4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				CREATE_INFOPLIST_SECTION_IN_BINARY = YES;
+				ENABLE_DEBUG_DYLIB = NO;
+				INFOPLIST_FILE = "Config/Helper-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.siliconvram.helper;
+				PRODUCT_NAME = SiliconVRAMHelper;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		D20BA18036602230FF22D26E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.siliconvram.app;
+				PRODUCT_NAME = SiliconVRAM;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		EA0C943995226B55B044B423 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.siliconvram.app;
+				PRODUCT_NAME = SiliconVRAM;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		09343BD0C3659DC29D21FBAB /* Build configuration list for PBXNativeTarget "SiliconVRAM" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA0C943995226B55B044B423 /* Debug */,
+				D20BA18036602230FF22D26E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		83EC42E98C3FA2EB22ED1D33 /* Build configuration list for PBXNativeTarget "SiliconVRAMTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				31F2FC9C254CB3DB971BCBA9 /* Debug */,
+				754DAEDA1D2FFEAF66A0455F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A3B54001BED18AD5558A3699 /* Build configuration list for PBXNativeTarget "SiliconVRAMHelper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C1EB4391AFF0F59CE0FB9EA4 /* Debug */,
+				70FB9438457A5BE2DAEE1210 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B9021A8D92660DB7F39E44D0 /* Build configuration list for PBXProject "SiliconVRAM" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4F2FA6E4594ECB53CA6DB105 /* Debug */,
+				89583E6450F0AAF774F08BD5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AF64F3A0AF3E725EEEE155A4 /* Project object */;
+}

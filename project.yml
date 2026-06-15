@@ -1,0 +1,104 @@
+name: SiliconVRAM
+
+options:
+  bundleIdPrefix: com.siliconvram
+  deploymentTarget:
+    macOS: "26.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    ARCHS: arm64
+    CODE_SIGN_STYLE: Automatic
+    CURRENT_PROJECT_VERSION: "1"
+    ENABLE_HARDENED_RUNTIME: YES
+    MACOSX_DEPLOYMENT_TARGET: "26.0"
+    MARKETING_VERSION: "1.0.0"
+    SWIFT_VERSION: "5.0"
+
+targets:
+  SiliconVRAMHelper:
+    type: tool
+    platform: macOS
+    sources:
+      - path: Sources/SiliconVRAMHelper
+      - path: Shared
+    info:
+      path: Config/Helper-Info.plist
+      properties:
+        CFBundlePackageType: BNDL
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+    settings:
+      base:
+        CREATE_INFOPLIST_SECTION_IN_BINARY: YES
+        ENABLE_DEBUG_DYLIB: NO
+        PRODUCT_BUNDLE_IDENTIFIER: com.siliconvram.helper
+        PRODUCT_NAME: SiliconVRAMHelper
+
+  SiliconVRAM:
+    type: application
+    platform: macOS
+    sources:
+      - path: Sources/SiliconVRAM
+      - path: Shared
+    info:
+      path: Config/App-Info.plist
+      properties:
+        CFBundleDisplayName: Silicon VRAM
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSUIElement: true
+        NSHighResolutionCapable: true
+        NSPrincipalClass: NSApplication
+    settings:
+      base:
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_APP_SANDBOX: NO
+        PRODUCT_BUNDLE_IDENTIFIER: com.siliconvram.app
+        PRODUCT_NAME: SiliconVRAM
+    dependencies:
+      - target: SiliconVRAMHelper
+        embed: false
+        link: false
+    postBuildScripts:
+      - name: Embed Privileged Helper
+        basedOnDependencyAnalysis: false
+        script: |
+          set -euo pipefail
+          APP_CONTENTS="${TARGET_BUILD_DIR}/${WRAPPER_NAME}/Contents"
+          mkdir -p "${APP_CONTENTS}/MacOS"
+          mkdir -p "${APP_CONTENTS}/Library/LaunchDaemons"
+          rm -f "${APP_CONTENTS}/Library/LaunchDaemons/"*.plist
+          /usr/bin/ditto \
+            "${BUILT_PRODUCTS_DIR}/SiliconVRAMHelper" \
+            "${APP_CONTENTS}/MacOS/SiliconVRAMHelper"
+          /usr/bin/ditto \
+            "${SRCROOT}/Config/com.siliconvram.helper.plist" \
+            "${APP_CONTENTS}/Library/LaunchDaemons/com.siliconvram.helper.plist"
+
+  SiliconVRAMTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: Tests/SiliconVRAMTests
+    dependencies:
+      - target: SiliconVRAM
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.siliconvram.tests
+
+schemes:
+  SiliconVRAM:
+    build:
+      targets:
+        SiliconVRAM: all
+        SiliconVRAMHelper: all
+        SiliconVRAMTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - SiliconVRAMTests
